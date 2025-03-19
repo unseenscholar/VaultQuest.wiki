@@ -121,6 +121,8 @@ Open Debug Menu | Opens debug tools (if you have the "debugger" title).
 
 <h3><strong>5.5 LLM Request</strong></h3>
 <p><img src="https://github.com/user-attachments/assets/05fed3c9-d61a-49a6-bda3-393b1541f981" alt="LLM Request"></p>
+![LLM Request](https://github.com/user-attachments/assets/f760a54e-1974-4d36-beb3-e101981c00ab)
+
 <p>By default, LLM decides the point to be debited for completing the request. Request responses are saved in the folder <code>QuestLog</code>.</p>
 
 <h3><strong>5.6 Theme Settings</strong></h3>
