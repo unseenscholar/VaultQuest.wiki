@@ -28,7 +28,7 @@
 </ul>
 <hr>
 <h3><strong>2.3 Task Assessment &amp; Automation</strong></h3>
-<p><img src="https://github.com/user-attachments/assets/e46dd448-a390-4c67-86c8-163faf39eff0" alt="Plugin Settings 2"></p>
+<p><img src="https://github.com/user-attachments/assets/e33b40cb-f2f6-4b32-b194-765fba13bc13" alt="Plugin Settings 2"></p>
 <ul>
 <li><strong>Scan Completed Tasks</strong>: Manually scan for completed tasks in tracked notes.</li>
 <li><strong>Scan Interval (Minutes)</strong>: Set how often the plugin scans for tasks (e.g., every 5 minutes).</li>
@@ -36,11 +36,13 @@
 </ul>
 <hr>
 <h3><strong>2.4 AI-Powered Task Scoring (LLM API)</strong></h3>
+<p><img src="https://github.com/user-attachments/assets/572e0990-b460-4277-a768-f2b487af2fb5" alt="Plugin Settings 3"></p>
 <ul>
 <li><strong>Enable AI Analysis</strong>: The plugin can assess task difficulty and assign points using a local LLM (e.g., GPT-4).</li>
 <li><strong>API URL &amp; Key</strong>: Set up access to your AI model (e.g., <code>http://localhost:1234</code>).</li>
 <li><strong>Test Connection</strong>: Check if the API is working.</li>
 <li><strong>LLM Model Selection</strong>: Choose a model for task analysis.</li>
+<li><strong>LLM Settings (NEW!)</strong>: Select the llm inference parameters to pass to the API. The Temperature affects the variability/randomness of the llm responses. A lower temperature value produces more deterministic and focused outputs, ideal for tasks requiring factual accuracy, such as summarization or translation. A larger value is suitable for more creative tasks Max tokens limits the output length of the LLM response (currently not implemented). The streaming setting enables streaming of the LLM response as it is generated (currently not implemented).</li>
 </ul>
 <hr>
 <h3><strong>2.5 Rate Limiting (Prevent Overloading the API)</strong></h3>
@@ -49,21 +51,17 @@
 <li><strong>Requests Per Minute</strong>: Set a safe limit (e.g., 10 requests per minute).</li>
 </ul>
 <hr>
-<h3><strong>2.6 Progress &amp; Achievements</strong></h3>
-<p><img src="https://github.com/user-attachments/assets/696bf265-43e8-45a0-b3fd-efd448b8079b" alt="Plugin Settings 3"></p>
+<h3><strong>2.6 Support Settings (NEW!)</strong></h3>
+<p><img src="https://github.com/user-attachments/assets/b45f018f-2de8-4d06-871e-75f1c3f39d64" alt="Plugin Settings 4"></p>
 <ul>
-<li><strong>View Stats</strong>: XP, level, tasks completed, and more.</li>
-</ul>
-<p><img src="https://github.com/user-attachments/assets/1519c7e9-371f-4708-84f2-9b29de329692" alt="Plugin Settings 4"></p>
-<ul>
-<li><strong>Achievements</strong>: Track your milestones (e.g., "Write 10,000 characters").</li>
-<li><strong>Task Streaks</strong>: Shows your current and longest streak.</li>
+<li>A list of settings to toggle different support features.</li>
 </ul>
 <hr>
-<h3><strong>2.7 Inventory Tab </strong></h3>
-<p><img src="https://github.com/user-attachments/assets/e2486557-cadf-43a2-83a4-94c974b55c49" alt="Plugin Settings 5"></p>
+<h3><strong>2.7 Notification Logging (NEW!) </strong></h3>
+<p><img src="https://github.com/user-attachments/assets/440856b3-ad9f-4b05-a3ab-aa4703ad4f0b" alt="Plugin Settings 6"></p>
 <ul>
-<li><strong>Enable Inventory Tab</strong>: Unlocks the inventory tab (requires the <strong>Infinite Inventory</strong> item from the Store).</li>
+<li><strong>Log plugin missed plugin messages</strong>: Enable logging of plugin notifications history.</li>
+<p><img src="https://github.com/user-attachments/assets/9e8a14e7-d3be-47f0-bb35-86bc599fa334" alt="Plugin Settings 7"></p>
 </ul>
 <hr>
 <h3><strong>2.8 Reset &amp; Debug Options</strong></h3>
@@ -74,10 +72,10 @@
 </ul>
 <hr>
 <h2><strong>3. Customization</strong></h2>
-<p><img src="https://github.com/user-attachments/assets/9df5faf9-7c4f-4b1f-a017-fd123c23a02f" alt="Plugin Settings"></p>
+<p><img src="https://github.com/user-attachments/assets/724db2b6-960a-4946-9b54-a7d313a1e6d2" alt="Plugin Settings"></p>
 <hr>
 <h2><strong>4. Commands &amp; Hotkeys</strong></h2>
-<p><img src="https://github.com/user-attachments/assets/0284caf6-30c0-4dc6-8c24-4951e6b76e55" alt="Commands"></p>
+<p><img src="https://github.com/user-attachments/assets/0dfbf219-e7c8-4dd1-a206-7b06788cf692" alt="Commands"></p>
 <p>You can assign hotkeys to the following commands in <strong>Settings → Hotkeys</strong>:</p>
 
 Command | Description
@@ -105,15 +103,15 @@ Open Debug Menu | Opens debug tools (if you have the "debugger" title).
 <p><strong>Refresh UI</strong> - Refresh UI elements (status bar) to update information if glitched out.</p>
 
 <h3><strong>5.2 Status Menu</strong></h3>
-<p><img src="https://github.com/user-attachments/assets/77746b12-4068-4379-a773-bb018115c84d" alt="Obsidian Status Menu"></p>
+<p><img src="https://github.com/user-attachments/assets/8d403de1-8684-48ea-babb-73b36b1f507b" alt="Status Menu"></p>
 <p>Apart from serving as a status display, the Status Menu can be used to activate item effects.</p>
-<p><img src="https://github.com/user-attachments/assets/02f1c94a-d1a1-4621-8edc-1ee30f13509e" alt="Status Menu"></p>
 
 <h3><strong>5.3 Complete Tasks</strong></h3>
 <p><img src="https://github.com/user-attachments/assets/77746b12-4068-4379-a773-bb018115c84d" alt="Complete Task"></p>
 <p>Marked tasks are periodically scanned (only those in tracked files) but can be manually triggered using the command or ribbon button. Just make sure to give it a minute or two to log the status change.</p>
 <p>If you want to use the LLM for the point assessment, just set the endpoint in the settings and ensure it is running. Point assignment changes with LLM quality. If the LLM is unavailable, it will fall back to the default point setting.</p>
 <p>Completed tasks are logged (accessible from the ribbon) to keep track of rewarded tasks.</p>
+<p><img src="https://github.com/user-attachments/assets/a67c9937-8a56-46d3-b955-28674b620d4b" alt="Complete Task"></p>
 
 <h3><strong>5.4 Store Purchase</strong></h3>
 <p><img src="https://github.com/user-attachments/assets/74695918-590c-44f5-b978-7d0df86a1d2f" alt="Store Purchase"></p>
@@ -138,6 +136,7 @@ Open Debug Menu | Opens debug tools (if you have the "debugger" title).
 <li>Unlock achievements for various milestones (e.g., <strong>Wordsmith</strong> for writing 10,000 characters).</li>
 <li>When unlocked, achievements provide rewards like XP, points, or buffs.</li>
 <li>View achievements in <strong>Settings → Gamify Plugin → Achievements</strong>.</li>
+<p><img src="https://github.com/user-attachments/assets/d087ab16-da96-40c0-a73c-2dbb3951459f" alt="Achievements"></p>
 </ul>
 <hr>
 <h2><strong>7. FAQ</strong></h2>
