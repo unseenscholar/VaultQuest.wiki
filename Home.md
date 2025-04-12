@@ -138,6 +138,13 @@ Open Debug Menu | Opens debug tools (if you have the "debugger" title).
 <li>View achievements in <strong>Settings → Gamify Plugin → Achievements</strong>.</li>
 <p><img src="https://github.com/user-attachments/assets/d087ab16-da96-40c0-a73c-2dbb3951459f" alt="Achievements"></p>
 </ul>
+<h2><strong>7. Item Crafter</strong></h2>
+<ul>
+<p><img src="https://github.com/user-attachments/assets/87e7a84a-6ed6-45a4-a0fe-1bd3cd9cc882" alt="Item Crafter"></p>
+
+<li>The Item Crafter menu can be used to craft items with custom effects. Each item category requires the corresponding consumable crafting material from the store.</li>
+<li>Created items are refreshed in the store on plugin restart (w.i.p)</li>
+<li>Item creation does not initiate if you don't have sufficient point balance.</li>
 <hr>
 <h2><strong>7. FAQ</strong></h2>
 <h3><strong>❓ How do I reset my progress?</strong></h3>
